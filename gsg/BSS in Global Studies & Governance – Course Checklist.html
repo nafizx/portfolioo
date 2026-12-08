@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>BSS in Global Studies &amp; Governance – Course Checklist</title>
+<meta name="claude:search" content="Course checklist for the Bachelor of Social Science in Global Studies and Governance. Students tick courses as completed or planned, see a click counter on every course, search and filter by category, and track credits per category. Similar to a degree audit or program planner.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#f4f6fb;--card:#fff;--tx:#1c2433;--mu:#667085;--bd:#e3e8f0;--pri:#1d4ed8;--done:#16a34a;--plan:#f59e0b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1420;--card:#192032;--tx:#e8edf7;--mu:#9aa6bd;--bd:#2a3550;--pri:#6b9bff}}
+:root[data-theme="dark"]{--bg:#0f1420;--card:#192032;--tx:#e8edf7;--mu:#9aa6bd;--bd:#2a3550;--pri:#6b9bff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(135deg,#1e3a8a,#7c3aed);color:#fff;padding:22px 16px 18px}
+header h1{margin:0 0 4px;font-size:20px}header p{margin:0;opacity:.85;font-size:13px}
+.wrap{max-width:900px;margin:0 auto;padding:0 12px 40px}
+.sum{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:-14px 0 12px}
+.sum div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;text-align:center}
+.sum b{display:block;font-size:20px}.sum span{font-size:11px;color:var(--mu)}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+input[type=search]{flex:1;min-width:160px;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--card);color:var(--tx);font-size:15px}
+button{font:inherit;cursor:pointer}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;margin-bottom:8px}
+.chip{white-space:nowrap;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:5px 11px;border-radius:99px;font-size:13px}
+.chip.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.reset{background:none;border:1px solid var(--bd);color:var(--mu);border-radius:10px;padding:8px 12px;font-size:13px}
+.grp{background:var(--card);border:1px solid var(--bd);border-radius:14px;margin-bottom:14px;overflow:hidden;border-top:4px solid var(--c)}
+.gh{padding:12px 14px}.gh h2{margin:0;font-size:16px}.gh small{color:var(--mu);display:block;margin:2px 0 8px}
+.gh .cr{font-size:13px;font-weight:600;margin-bottom:6px;display:flex;justify-content:space-between}
+.c{display:flex;align-items:center;gap:8px;padding:10px 14px;border-top:1px solid var(--bd);user-select:none}
+.c:active{background:var(--bg)}
+.c .n{flex:1;min-width:0}.c .n b{font-size:13px;color:var(--c)}.c .n div{font-size:14px}
+.c.d .n div{text-decoration:line-through;color:var(--mu)}
+.cnt{font-size:12px;color:var(--mu);min-width:38px;text-align:right}
+.t{border:1px solid var(--bd);background:var(--bg);color:var(--mu);border-radius:8px;padding:6px 9px;font-size:12px}
+.t.d{font-size:16px;min-width:40px}.t.d.on{background:var(--done);color:#fff;border-color:var(--done)}
+.t.p.on{background:var(--plan);color:#fff;border-color:var(--plan)}
+.empty{text-align:center;color:var(--mu);padding:30px}
+</style>
+</head>
+<body>
+<header><h1>BSS in Global Studies &amp; Governance</h1><p>Department course checklist · tick ✓ when completed, or mark Plan</p></header>
+<div class="wrap">
+<div class="sum">
+<div><b id="sD">0</b><span>Credits done</span></div>
+<div><b id="sP">0</b><span>Credits planned</span></div>
+
+</div>
+<div class="bar" id="tb" style="margin-bottom:12px"></div>
+<div class="tools"><input type="search" id="q" placeholder="Search course or code…"><button class="reset" id="rs">Reset all</button></div>
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+</div>
+<script>
+var G=[
+{id:"comm",n:"Communication Skills",need:9,note:"Foundation · Mandatory",c:"#2563eb",i:[["ENG101","English Listening & Speaking Skills"],["ENG102","Reading & Composition"],["ENG105","Business English"]]},
+{id:"comp",n:"Computer Skills",need:4,note:"Foundation · Lab is 1 credit",c:"#0891b2",i:[["CIS101","Fundamentals of Computer Systems"],["CIS101 Labs","Fundamentals of Computer System Labs",1]]},
+{id:"num",n:"Numeracy",need:6,note:"Foundation",c:"#0d9488",i:[["MAT100","Basic University Mathematics – I"],["MAT210","Basic University Mathematics – II"]]},
+{id:"nat",n:"Natural Sciences",need:6,note:"Foundation · Any two",c:"#16a34a",i:[["ENV100","Basics of Climate Change"],["ENV101","Introduction to Environmental Science"],["ENV102","World Geography"],["ENV102T","World Geography Tutorial"]]},
+{id:"soc",n:"Social Sciences",need:6,note:"Foundation · Any two",c:"#ca8a04",i:[["ANT101","Introduction to Anthropology"],["CMN201","Introduction to Communications"],["ECN200","Introduction to Economics"],["ECN201","Principles of Microeconomics"],["HEA101","Health and Society"],["SOC101","Introduction to Sociology"],["SOC202","Social Psychology"]]},
+{id:"hum",n:"Humanities",need:6,note:"Foundation · Any one required from the list; a language course is mandatory for GSG majors",c:"#ea580c",i:[["NCN101","National Culture and Heritage"],["BLA101","Bangla Literature & Art"],["BDS109","Bangladesh 1971: Through the Lenses"],["BPH101","Bangladesh Political History"],["FRN101","Elementary French"]]},
+{id:"lfe",n:"Live-in-Field Experience",need:3,note:"Mandatory for all majors",c:"#dc2626",i:[["LFE201","Live-in-Field Experience"]]},
+{id:"core",n:"GSG Core Courses",need:36,note:"All mandatory for GSG majors",c:"#7c3aed",i:[["GSG101","Introduction to Global Studies"],["GSG102","Introduction to Governance Studies"],["GSG103","Theories and Methods of Interdisciplinary Studies"],["GSG201","Theories of International Relations"],["GSG202","Global History: 20th Century and beyond"],["GSG203","Security Studies"],["GSG304","Research Methodology: Qualitative and Quantitative"],["GSG305","Politics and Government in Developing Countries with Special Reference to Bangladesh"],["GSG306","Dynamics of International Organizations"],["GSG402","Theories of Socio-Political Economy of Development"],["GSG403","Global Ecology: Culture, Communication, & Demography"]]},
+{id:"conc",n:"GSG Concentrations",need:15,note:"Any 5: 2 from 200-level, 2 from 300-level, 1 from 400-level",c:"#c026d3",i:[["GSG210","Foreign Policy Analysis"],["GSG220","Theories of War & Conflict"],["GSG221","Surveillance, Intelligence, and National Security"],["GSG231","Cultural Governance and Soft Power"],["GSG251","Gender and Development"],["GSG260","Human Geography & Global Demography"],["GSG261","Resource Governance"],["GSG310","Introduction to International Law"],["GSG311","Political Ideologies"],["GSG320","Ethnic Conflict and Counterinsurgencies"],["GSG321","International Terrorism and Counterterrorism"],["GSG331","Public Policy Making in Bangladesh"],["GSG351","Regional Economic Integration and Global Affairs"],["GSG410","Political Institutions"],["GSG440","Global Communication"],["GSG450","International Economic Institutions & Global Poverty"],["GSG460","Climate Change Governance: Performance Monitoring"]]},
+{id:"reg",n:"GSG Regional Studies",need:9,note:"Any 3: at least 1 from 200-level and 2 from 300-level",c:"#db2777",i:[["GSG280","South Asian Politics"],["GSG282","China in International System"],["GSG380","Middle Eastern Studies"],["GSG381","North American Studies"],["GSG382","East Asian Studies"],["GSG383","European Studies"],["GSG385","African Studies"],["GSG386","Latin American Studies"],["GSG387","Southeast Asian Studies"]]},
+{id:"spec",n:"GSG Specializations",need:9,note:"Any 3 courses",c:"#e11d48",i:[["GSG480","Contemporary Bangladesh Society"],["GSG483","Peace and Conflict Studies"],["GSG484","Mass Violence, Genocide, and Social Memory"],["GSG485","Ethics and Morality in Politics"],["GSG490","Global Environmental Politics"],["GSG491","Global Public Health"],["GSG492","Citizenship, Statelessness and Refugee Crisis"],["GSG495","Statistics for Social Research"]]},
+{id:"lang",n:"Language Studies",need:3,note:"Compulsory",c:"#4f46e5",i:[["GSG497","Language Studies"]]},
+{id:"thes",n:"Thesis / Internship",need:3,note:"Choose one: 3 credits",c:"#475569",i:[["GSG498","Internship"],["GSG499","Thesis"]]}
+];
+var K="gsg-checklist-v1",S={};
+try{S=JSON.parse(localStorage.getItem(K)||"{}")}catch(e){S={}}
+function save(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+function st(code){return S[code]||(S[code]={s:"",n:0})}
+var cat="all",q="";
+function cr(x){return x[2]||3}
+function render(){
+ var h="",tD=0,tP=0,tC=0,tN=0,seg="";
+ G.forEach(function(g){
+  var d=0,p=0,rows="";
+  g.i.forEach(function(x){
+   var s=st(x[0]);
+   if(s.s=="d")d+=cr(x);if(s.s=="p")p+=cr(x);
+   if(q&&(x[0]+" "+x[1]).toLowerCase().indexOf(q)<0)return;
+   rows+='<div class="c'+(s.s=="d"?" d":"")+'" data-k="'+x[0]+'"><div class="n"><b>'+x[0]+'</b><div>'+x[1]+'</div></div><button class="t d'+(s.s=="d"?" on":"")+'" data-a="d" aria-label="Completed">✓</button><button class="t p'+(s.s=="p"?" on":"")+'" data-a="p">Plan</button></div>';
+  });
+  tD+=d;tP+=p;tN+=g.need;
+  seg+='';
+  if((cat=="all"||cat==g.id)&&rows){
+   var pd=Math.min(100,d/g.need*100),pp=Math.min(100-pd,p/g.need*100);
+   h+='<div class="grp" style="--c:'+g.c+'"><div class="gh"><h2>'+g.n+'</h2><small>'+g.note+'</small><div class="cr"><span>'+d+' done · '+p+' planned</span><span>need '+g.need+' cr</span></div><div class="bar"><i style="width:'+pd+'%;background:var(--done)"></i><i style="width:'+pp+'%;background:var(--plan)"></i></div></div>'+rows+'</div>';
+  }
+ });
+ document.getElementById("list").innerHTML=h||'<div class="empty">No courses match.</div>';
+ document.getElementById("sD").textContent=tD+"/"+tN;
+ document.getElementById("sP").textContent=tP;
+
+ document.getElementById("tb").innerHTML='<i style="width:'+Math.min(100,tD/tN*100)+'%;background:var(--done)"></i><i style="width:'+Math.min(100-tD/tN*100,tP/tN*100)+'%;background:var(--plan)"></i>';
+}
+var ch='<button class="chip on" data-g="all">All</button>';
+G.forEach(function(g){ch+='<button class="chip" data-g="'+g.id+'">'+g.n+'</button>'});
+document.getElementById("chips").innerHTML=ch;
+document.getElementById("chips").onclick=function(e){
+ var b=e.target.closest(".chip");if(!b)return;cat=b.dataset.g;
+ [].forEach.call(this.children,function(c){c.classList.toggle("on",c===b)});render();
+};
+document.getElementById("q").oninput=function(){q=this.value.trim().toLowerCase();render()};
+document.getElementById("list").onclick=function(e){
+ var r=e.target.closest(".c");if(!r)return;
+ var s=st(r.dataset.k),b=e.target.closest(".t");
+ if(!b)return;s.s=(s.s==b.dataset.a)?"":b.dataset.a;
+ save();render();
+};
+document.getElementById("rs").onclick=function(){
+ if(this.dataset.arm){S={};save();this.dataset.arm="";this.textContent="Reset all";render();return}
+ this.dataset.arm="1";this.textContent="Tap again to confirm";
+ var t=this;setTimeout(function(){t.dataset.arm="";t.textContent="Reset all"},3000);
+};
+render();
+</script>
+</body>
+</html>
